@@ -1,0 +1,12 @@
+# Maven build files
+target/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# ZIP files
+*.zip
